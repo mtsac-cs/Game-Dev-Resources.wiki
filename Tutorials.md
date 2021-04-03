@@ -1,11 +1,13 @@
-• Game Dev Underground (Learn everything about Game Design and how to be a successful Indie Dev): https://www.youtube.com/channel/UC_hwKJdF3KRAy4QIaiCSMgQ/playlists
+**General Resources**
 
+• Game Dev Underground (Learn everything about Game Design and how to be a successful Indie Dev): https://www.youtube.com/channel/UC_hwKJdF3KRAy4QIaiCSMgQ/playlists
 
 • Marketing Talks for Games: https://www.youtube.com/playlist?list=PL2e4mYbwSTbZkUdVQD0zM3QEyoHhrl_1U
 
 ---
 **Unity tutorials:**
 
+• Brackeys (Probably the best place to start learning how to make Unity games) https://www.youtube.com/channel/UCYbK_tjZ2OrIZFBvU6CCMiA
 
 
 ---
@@ -27,5 +29,9 @@
 
 • MattsCreative (More UE4 Tutorials): https://www.youtube.com/playlist?list=PLd2rY36Ym3b__KlGYpjtYOvwLVVsKz0lV
 
+
+---
+
+**Renpy**
 
 • Renpy Cookbook (A long of many  Renpy tutorials): https://lemmasoft.renai.us/forums/viewtopic.php?f=51&t=34131
