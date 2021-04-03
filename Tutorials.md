@@ -1,11 +1,10 @@
 • Game Dev Underground (Learn everything about Game Design and how to be a successful Indie Dev): https://www.youtube.com/channel/UC_hwKJdF3KRAy4QIaiCSMgQ/playlists
 
 
-• Brackeys (Probably the best place to start learning how to make Unity games) https://www.youtube.com/channel/UCYbK_tjZ2OrIZFBvU6CCMiA
-
-
 • Marketing Talks for Games: https://www.youtube.com/playlist?list=PL2e4mYbwSTbZkUdVQD0zM3QEyoHhrl_1U
 
+---
+**Unity tutorials:**
 
 
 
