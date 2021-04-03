@@ -1,4 +1,4 @@
-Welcome to the Game-Dev-Resources wiki!
+# Welcome to the Game-Dev-Resources wiki!
 
 ### Useful Discord Servers: https://github.com/mtsac-cs/Game-Dev-Resources/wiki/Discord-Servers
 
