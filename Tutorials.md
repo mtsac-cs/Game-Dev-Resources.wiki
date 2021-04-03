@@ -1,4 +1,4 @@
-**General Resources**
+**General Resources:**
 
 • Game Dev Underground (Learn everything about Game Design and how to be a successful Indie Dev): https://www.youtube.com/channel/UC_hwKJdF3KRAy4QIaiCSMgQ/playlists
 
@@ -32,6 +32,6 @@
 
 ---
 
-**Renpy**
+**Renpy:**
 
 • Renpy Cookbook (A long of many  Renpy tutorials): https://lemmasoft.renai.us/forums/viewtopic.php?f=51&t=34131
