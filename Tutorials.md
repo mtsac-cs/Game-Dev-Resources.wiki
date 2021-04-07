@@ -9,6 +9,7 @@
 
 • Brackeys (Probably the best place to start learning how to make Unity games) https://www.youtube.com/channel/UCYbK_tjZ2OrIZFBvU6CCMiA
 
+• Unity's Animation System Explained: https://www.youtube.com/playlist?list=PLwyUzJb_FNeTQwyGujWRLqnfKpV-cj-eO
 
 ---
 **Unreal Engine (UE4) tutorials:**
