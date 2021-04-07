@@ -11,6 +11,8 @@
 
 • Unity's Animation System Explained: https://www.youtube.com/playlist?list=PLwyUzJb_FNeTQwyGujWRLqnfKpV-cj-eO
 
+• Third Person Camera Tutorial: https://youtu.be/4HpC--2iowE
+
 ---
 **Unreal Engine (UE4) tutorials:**
 
