@@ -4,6 +4,8 @@
 
 • All 2D assets on Unreal Engine Marketplace (Nearly all cost money but are worth): https://unrealengine.com/marketplace/en-US/content-cat/assets/2d?count=20&sortBy=effectiveDate&sortDir=DESC&start=0
 
+• More Free 2D and 3D assets: https://devassets.com/
+
 • More Free 2D game assets: https://www.gamedevmarket.net/category/2d/?type=free
 
 • More Free 2D game assets: https://opengameart.org/
