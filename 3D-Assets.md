@@ -28,6 +28,9 @@ https://quixel.com/megascans
 • Free 3d models (mixed quality): https://free3d.com/
 
 
+• More Free 2D and 3D assets: https://devassets.com/
+
+
 • CGtrader (free and paid 3D models): https://www.cgtrader.com/
 
 
