@@ -69,3 +69,5 @@ https://quixel.com/megascans
 
 • Heightmap Generator (used to easily generate an entire 3d environment): 
 https://azgaar.github.io/Fantasy-Map-Generator/
+
+• Free High Quality PBR (3D textures/Materials): https://substance3d.adobe.com/assets
